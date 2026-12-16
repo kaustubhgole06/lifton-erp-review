@@ -1,0 +1,793 @@
+{
+  "departments": [
+    "Administration",
+    "Sales",
+    "R&M",
+    "Installation",
+    "AMC",
+    "Field Service",
+    "HR",
+    "Dispatch",
+    "Accounts",
+    "Management",
+    "Operations"
+  ],
+  "roles": [
+    {
+      "own_branch": false,
+      "name": "System Administrator",
+      "grants": [
+        "employees.view",
+        "employees.create",
+        "employees.edit",
+        "employees.delete",
+        "departments.view",
+        "departments.create",
+        "departments.edit",
+        "departments.delete",
+        "roles.view",
+        "roles.create",
+        "roles.edit",
+        "roles.delete",
+        "employees.activate",
+        "employees.assign",
+        "audit.view",
+        "branches.view",
+        "branches.edit",
+        "branches.create",
+        "branches.delete",
+        "designations.view",
+        "designations.edit",
+        "designations.create",
+        "designations.delete",
+        "customers.view",
+        "customers.edit",
+        "customers.create",
+        "customers.delete",
+        "projects.view",
+        "projects.edit",
+        "projects.create",
+        "projects.delete",
+        "sites.view",
+        "sites.edit",
+        "sites.create",
+        "sites.delete",
+        "lifts.view",
+        "lifts.edit",
+        "lifts.create",
+        "lifts.delete",
+        "lift-types.view",
+        "lift-types.edit",
+        "lift-types.create",
+        "lift-types.delete",
+        "contractors.view",
+        "contractors.edit",
+        "contractors.create",
+        "contractors.delete",
+        "suppliers.view",
+        "suppliers.edit",
+        "suppliers.create",
+        "suppliers.delete",
+        "materials.view",
+        "materials.edit",
+        "materials.create",
+        "materials.delete",
+        "units.view",
+        "units.edit",
+        "units.create",
+        "units.delete",
+        "stores.view",
+        "stores.edit",
+        "stores.create",
+        "stores.delete",
+        "amc-types.view",
+        "amc-types.edit",
+        "amc-types.create",
+        "amc-types.delete",
+        "frequencies.view",
+        "frequencies.edit",
+        "frequencies.create",
+        "frequencies.delete",
+        "contract-categories.view",
+        "contract-categories.edit",
+        "contract-categories.create",
+        "contract-categories.delete",
+        "payment-categories.view",
+        "payment-categories.edit",
+        "payment-categories.create",
+        "payment-categories.delete",
+        "statuses.view",
+        "statuses.edit",
+        "statuses.create",
+        "statuses.delete",
+        "numbering.view",
+        "numbering.edit",
+        "documents.upload",
+        "documents.download",
+        "profiles.view",
+        "profiles.edit",
+        "sales.view",
+        "sales.create",
+        "sales.edit",
+        "sales.assign",
+        "sales.receive",
+        "sales.respond",
+        "sales.follow",
+        "sales.inspect",
+        "sales.quote",
+        "sales.confirm",
+        "sales.order",
+        "sales.payment",
+        "sales.files",
+        "sales.report",
+        "sales.export",
+        "rm.view",
+        "rm.create",
+        "rm.assign",
+        "rm.respond",
+        "rm.engineer",
+        "rm.manager",
+        "rm.inspector",
+        "rm.inspect",
+        "rm.evaluate",
+        "rm.quote",
+        "rm.confirm",
+        "rm.job",
+        "rm.material",
+        "rm.payment",
+        "rm.progress",
+        "rm.safety",
+        "rm.prepare",
+        "rm.files",
+        "rm.report",
+        "rm.export",
+        "shared.references",
+        "install.view",
+        "install.plan",
+        "install.gad",
+        "install.submit",
+        "install.activity",
+        "install.assign",
+        "install.bill",
+        "install.material",
+        "install.inspect",
+        "install.handover",
+        "install.files",
+        "install.report",
+        "install.export",
+        "install.configure",
+        "install.review",
+        "amc.view",
+        "amc.manage",
+        "amc.report",
+        "accounts.view",
+        "accounts.check",
+        "accounts.proof",
+        "accounts.report",
+        "leave.apply",
+        "leave.policy",
+        "leave.verify",
+        "leave.report",
+        "leave.review",
+        "inbox.view",
+        "field.view",
+        "field.plan",
+        "field.close",
+        "field.report",
+        "operations.view",
+        "operations.check",
+        "operations.report",
+        "overview.view",
+        "overview.report"
+      ],
+      "global_scope": true,
+      "locked": true
+    },
+    {
+      "own_branch": false,
+      "name": "Sales Executive",
+      "grants": [
+        "sales.view",
+        "sales.create",
+        "sales.edit",
+        "sales.receive",
+        "sales.respond",
+        "sales.follow",
+        "sales.inspect",
+        "sales.quote",
+        "sales.payment",
+        "sales.files",
+        "leave.apply",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Sales Manager",
+      "grants": [
+        "employees.view",
+        "sales.view",
+        "sales.create",
+        "sales.edit",
+        "sales.assign",
+        "sales.receive",
+        "sales.respond",
+        "sales.follow",
+        "sales.inspect",
+        "sales.quote",
+        "sales.confirm",
+        "sales.order",
+        "sales.payment",
+        "sales.files",
+        "sales.report",
+        "sales.export",
+        "leave.apply",
+        "leave.review",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "R&M Executive",
+      "grants": [
+        "rm.view",
+        "rm.create",
+        "rm.respond",
+        "rm.quote",
+        "rm.payment",
+        "rm.files",
+        "shared.references",
+        "leave.apply",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Engineer",
+      "grants": [
+        "rm.view",
+        "rm.engineer",
+        "rm.inspect",
+        "rm.evaluate",
+        "rm.progress",
+        "rm.material",
+        "rm.files",
+        "shared.references",
+        "leave.apply",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "R&M Head",
+      "grants": [
+        "employees.view",
+        "rm.view",
+        "rm.create",
+        "rm.assign",
+        "rm.respond",
+        "rm.engineer",
+        "rm.manager",
+        "rm.inspector",
+        "rm.inspect",
+        "rm.evaluate",
+        "rm.quote",
+        "rm.confirm",
+        "rm.job",
+        "rm.material",
+        "rm.payment",
+        "rm.progress",
+        "rm.safety",
+        "rm.prepare",
+        "rm.files",
+        "rm.report",
+        "rm.export",
+        "shared.references",
+        "leave.apply",
+        "leave.review",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Installation Engineer",
+      "grants": [
+        "shared.references",
+        "install.view",
+        "install.plan",
+        "install.gad",
+        "install.submit",
+        "install.activity",
+        "install.assign",
+        "install.bill",
+        "install.material",
+        "install.inspect",
+        "install.handover",
+        "install.files",
+        "install.report",
+        "install.export",
+        "leave.apply",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Contractor",
+      "grants": [
+        "leave.apply",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Project Manager",
+      "grants": [
+        "employees.view",
+        "shared.references",
+        "install.view",
+        "install.plan",
+        "install.gad",
+        "install.submit",
+        "install.activity",
+        "install.assign",
+        "install.bill",
+        "install.material",
+        "install.inspect",
+        "install.handover",
+        "install.files",
+        "install.report",
+        "install.export",
+        "leave.apply",
+        "leave.review",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "AMC Executive",
+      "grants": [
+        "shared.references",
+        "amc.view",
+        "amc.manage",
+        "amc.report",
+        "leave.apply",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "AMC Manager",
+      "grants": [
+        "employees.view",
+        "shared.references",
+        "amc.view",
+        "amc.manage",
+        "amc.report",
+        "leave.apply",
+        "leave.review",
+        "inbox.view",
+        "field.view",
+        "field.plan",
+        "field.close",
+        "field.report"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Technician",
+      "grants": [
+        "leave.apply",
+        "inbox.view",
+        "field.view",
+        "field.work"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Field Engineer",
+      "grants": [
+        "leave.apply",
+        "inbox.view",
+        "field.view",
+        "field.work"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Group Supervisor",
+      "grants": [
+        "employees.view",
+        "leave.apply",
+        "leave.review",
+        "inbox.view",
+        "field.view",
+        "field.plan",
+        "field.close",
+        "field.report",
+        "shared.references"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "HR",
+      "grants": [
+        "employees.view",
+        "employees.create",
+        "employees.edit",
+        "employees.activate",
+        "leave.apply",
+        "leave.policy",
+        "leave.verify",
+        "leave.report",
+        "inbox.view"
+      ],
+      "global_scope": true,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Dispatch",
+      "grants": [
+        "shared.references",
+        "leave.apply",
+        "inbox.view",
+        "operations.view",
+        "operations.check",
+        "operations.report"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Accounts",
+      "grants": [
+        "accounts.view",
+        "accounts.check",
+        "accounts.proof",
+        "accounts.report",
+        "leave.apply",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Director",
+      "grants": [
+        "employees.view",
+        "leave.apply",
+        "inbox.view",
+        "overview.view",
+        "overview.report"
+      ],
+      "global_scope": true,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Department Head",
+      "grants": [
+        "employees.view",
+        "leave.apply",
+        "leave.review",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Employee",
+      "grants": [
+        "leave.apply",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    },
+    {
+      "own_branch": false,
+      "name": "Reporting Manager",
+      "grants": [
+        "employees.view",
+        "leave.apply",
+        "leave.review",
+        "inbox.view"
+      ],
+      "global_scope": false,
+      "locked": false
+    }
+  ],
+  "reviewers": {
+    "RV-ADMIN": [
+      "System Administrator",
+      "Administration"
+    ],
+    "RV-SALES": [
+      "Sales Manager",
+      "Sales"
+    ],
+    "RV-REPAIR": [
+      "R&M Head",
+      "R&M"
+    ],
+    "RV-INSTALL": [
+      "Installation Engineer",
+      "Installation"
+    ],
+    "RV-PROJECT": [
+      "Project Manager",
+      "Installation"
+    ],
+    "RV-AMC": [
+      "AMC Manager",
+      "AMC"
+    ],
+    "RV-CONTRACTS": [
+      "AMC Executive",
+      "AMC"
+    ],
+    "RV-ACCOUNTS": [
+      "Accounts",
+      "Accounts"
+    ],
+    "RV-HR": [
+      "HR",
+      "HR"
+    ],
+    "RV-MANAGER": [
+      "Reporting Manager",
+      "Operations"
+    ],
+    "RV-STAFF": [
+      "Employee",
+      "Operations"
+    ],
+    "RV-TECH": [
+      "Technician",
+      "Field Service"
+    ],
+    "RV-FIELD": [
+      "Field Engineer",
+      "Field Service"
+    ],
+    "RV-SUP": [
+      "Group Supervisor",
+      "Field Service"
+    ],
+    "RV-DISPATCH": [
+      "Dispatch",
+      "Dispatch"
+    ],
+    "RV-DIRECTOR": [
+      "Director",
+      "Management"
+    ]
+  },
+  "series": [
+    {
+      "code": "customers",
+      "prefix": "CUS",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "projects",
+      "prefix": "PRJ",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "sites",
+      "prefix": "SIT",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "lifts",
+      "prefix": "LFT",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "contractors",
+      "prefix": "CON",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "suppliers",
+      "prefix": "SUP",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "enquiries",
+      "prefix": "ENQ",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "orders",
+      "prefix": "ORD",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "jobs",
+      "prefix": "JOB",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "visits",
+      "prefix": "VIS",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "breakdowns",
+      "prefix": "BRK",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "payments",
+      "prefix": "PAY",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "material-requests",
+      "prefix": "MR",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "quotations",
+      "prefix": "QTN",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "rm-enquiries",
+      "prefix": "RME",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "rm-quotes",
+      "prefix": "RMQ",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "rm-jobs",
+      "prefix": "RMJ",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "installation",
+      "prefix": "INS",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "drawings",
+      "prefix": "GAD",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "contractor-bills",
+      "prefix": "CB",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "install-material",
+      "prefix": "IMR",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "amc-enquiry",
+      "prefix": "AME",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "amc-quote",
+      "prefix": "AMQ",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "amc-contract",
+      "prefix": "AMC",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "leave",
+      "prefix": "LVE",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "renewals",
+      "prefix": "REN",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "third-party",
+      "prefix": "TPA",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    },
+    {
+      "code": "supply",
+      "prefix": "SUP",
+      "width": 6,
+      "pattern": "{prefix}-{n}",
+      "active": true
+    }
+  ]
+}

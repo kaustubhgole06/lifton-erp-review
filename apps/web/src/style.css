@@ -1,0 +1,258 @@
+@import "tailwindcss";
+body {
+  font:
+    14px/1.5 "Segoe UI",
+    sans-serif;
+  color: #465b76;
+  background: #f4f7fb;
+}
+h1,
+h2,
+b,
+strong {
+  color: #102843;
+  font-weight: 650;
+}
+h1 {
+  font-size: clamp(24px, 3vw, 32px);
+  letter-spacing: -0.04em;
+}
+h2 {
+  font-size: 19px;
+  margin-bottom: 14px;
+}
+.shell {
+  display: grid;
+  grid-template-columns: 235px minmax(0, 1fr);
+}
+aside {
+  background: #0e2541;
+  color: #c2cee2;
+  min-height: 100vh;
+  padding: 30px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+aside strong {
+  color: white;
+  padding: 0 12px;
+}
+small {
+  letter-spacing: 0.14em;
+  margin: 42px 12px 10px;
+  color: #93aaca;
+  font-size: 10px;
+}
+aside a,
+button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 8px;
+  padding: 11px 15px;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: capitalize;
+}
+aside a:hover,
+.selected {
+  background: #213f66;
+  color: white;
+}
+header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 15px 4%;
+  background: white;
+  border-bottom: 1px solid #dde5ee;
+}
+section {
+  margin: 32px auto;
+  width: 92%;
+  max-width: 1320px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+article,
+form {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #dee6ef;
+  box-shadow: 0 3px 6px #15294804;
+  padding: 24px;
+}
+.bar {
+  display: grid;
+  grid-template-columns: minmax(100px, 20%) 1fr 26px;
+  align-items: center;
+  gap: 18px;
+  margin: 17px 0;
+}
+button {
+  background: #225bd7;
+  color: white;
+  justify-content: center;
+  padding: 10px 16px;
+}
+button:hover {
+  filter: brightness(0.93);
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.light {
+  color: #254875;
+  background: #eff4fa;
+}
+.danger {
+  background: #a13244;
+}
+.mobile {
+  display: none;
+}
+input:not([type="checkbox"]),
+select {
+  background: white;
+  padding: 10px;
+  border: 1px solid #ccd7e3;
+  border-radius: 7px;
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+}
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.filters > * {
+  max-width: 220px;
+}
+table {
+  text-align: left;
+  width: 100%;
+  white-space: nowrap;
+}
+th,
+td {
+  padding: 14px 10px;
+  border-bottom: 1px solid #eef2f7;
+}
+th {
+  background: #f6f8fc;
+  font-size: 12px;
+}
+.badge {
+  color: #006548;
+  background: #def8ed;
+  padding: 4px 9px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+.login,
+.overlay {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background: #0e2541;
+  padding: 16px;
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: #10284388;
+  z-index: 5;
+}
+form {
+  width: min(440px, 94vw);
+  display: grid;
+  gap: 16px;
+  max-height: 92dvh;
+  overflow: auto;
+  padding: 32px;
+}
+form a {
+  color: #1852bf;
+}
+@media (max-width: 780px) {
+  .shell {
+    display: block;
+  }
+  aside {
+    display: none;
+  }
+  aside.open {
+    display: flex;
+    position: absolute;
+    inset: 75px auto auto 0;
+    min-height: 70vh;
+    z-index: 3;
+  }
+  .mobile {
+    display: block;
+  }
+  article {
+    padding: 15px;
+  }
+}
+aside {
+  max-height: 100dvh;
+  overflow: auto;
+  position: sticky;
+  top: 0;
+}
+aside summary {
+  cursor: pointer;
+  padding: 12px 15px;
+  font-weight: 600;
+}
+aside details a {
+  font-size: 13px;
+  padding: 8px 15px 8px 28px;
+}
+.master-dialog {
+  width: min(620px, 94vw);
+}
+.record-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: 14px;
+}
+.record-grid dt {
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.record-grid dd {
+  color: #102843;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+[role="alert"] {
+  color: #9b2c32;
+  padding: 10px;
+  background: #fff3ed;
+}
+@media (max-width: 780px) {
+  aside.open {
+    max-height: calc(100dvh - 75px);
+  }
+}
+.sales-detail {
+  width: min(800px, 94vw);
+  max-height: 92dvh;
+  overflow: auto;
+}
+.sales-detail h2 {
+  margin-top: 10px;
+}
+.sales-detail a {
+  align-self: center;
+}
+.sales-detail .record-grid {
+  gap: 10px;
+}

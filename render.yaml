@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: lifton-erp-review
+    runtime: docker
+    region: singapore
+    plan: free
+    branch: main
+    autoDeployTrigger: commit
+    dockerfilePath: ./Dockerfile.review
+    healthCheckPath: /healthz
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: REVIEW_PASSWORD_HASHES
+        sync: false
